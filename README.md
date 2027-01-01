@@ -2,3 +2,4 @@
 
 Nama: Baginda Ahmadianta
 NIM : [25010110095]
+Kelas : Ilkom B
