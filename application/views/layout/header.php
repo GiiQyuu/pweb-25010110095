@@ -6,11 +6,9 @@
   <title><?= isset($title) ? html_escape($title) : 'Admin Panel' ?> | Rental Alat Camping</title>
 
   <!-- CSS Lokal (tanpa CDN) -->
-  <link rel="stylesheet" href="<?= base_url('assets/css/bootstrap.min.css') ?>">
   <link rel="stylesheet" href="<?= base_url('assets/css/adminlte.min.css') ?>">
   <link rel="stylesheet" href="<?= base_url('assets/css/bootstrap-icons.min.css') ?>">
   <link rel="stylesheet" href="<?= base_url('assets/css/dataTables.bootstrap5.min.css') ?>">
-  <link rel="stylesheet" href="<?= base_url('assets/css/sweetalert2.min.css') ?>">
   <link rel="stylesheet" href="<?= base_url('assets/css/select2.min.css') ?>">
 </head>
 <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">

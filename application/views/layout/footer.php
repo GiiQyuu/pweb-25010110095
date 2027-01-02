@@ -10,14 +10,15 @@
 </div><!-- /.app-wrapper -->
 
 <!-- JS Lokal (tanpa CDN) -->
-<script src="<?= base_url('assets/js/jquery-3.7.1.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/jquery.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/bootstrap.bundle.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/adminlte.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/dataTables.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/dataTables.bootstrap5.min.js') ?>"></script>
-<script src="<?= base_url('assets/js/sweetalert2.all.min.js') ?>"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script src="<?= base_url('assets/js/select2.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/jquery.validate.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/jquery.validate.id.min.js') ?>"></script>
 
 </body>
 </html>

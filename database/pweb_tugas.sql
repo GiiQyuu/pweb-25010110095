@@ -8,7 +8,7 @@ CREATE TABLE users (
 
 CREATE TABLE kategori (
   kategori_id INT AUTO_INCREMENT PRIMARY KEY,
-  kategori_name VARCHAR(50) NOT NULL UNIQUE,
+  kategori_namee VARCHAR(50) NOT NULL UNIQUE,
   kategori_keterangan VARCHAR(255) NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
@@ -32,7 +32,7 @@ CREATE TABLE produk (
 INSERT INTO users (user_name, user_email, user_password) VALUES
 ('Baginda Ahmadianta', 'admin@pweb.test', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi');
 
-INSERT INTO kategori (kategori_name, kategori_keterangan) VALUES
+INSERT INTO kategori (kategori_namee, kategori_keterangan) VALUES
 ('Tenda & Shelter', 'Berbagai jenis tenda dome, ultralight, dan flysheet untuk camping.'),
 ('Tidur & Kenyamanan', 'Sleeping bag, matras, dan bantal tiup untuk istirahat di alam.'),
 ('Peralatan Masak', 'Kompor portable, nesting, dan peralatan makan outdoor.'),
