@@ -19,6 +19,8 @@
 <script src="<?= base_url('assets/js/select2.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/jquery.validate.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/jquery.validate.id.min.js') ?>"></script>
+<script src="https://cdn.jsdelivr.net/npm/summernote@0.8.20/dist/summernote-lite.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cropperjs@1.6.2/dist/cropper.min.js"></script>
 
 </body>
 </html>
